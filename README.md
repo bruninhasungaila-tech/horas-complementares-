@@ -7,10 +7,11 @@ Sistema em **Python** desenvolvido para analisar textos brutos e certificados (e
 
 ## Estrutura do Projeto
 
-- **[regras_fatesg.py](file:///c:/Users/Aluno/Desktop/horas%20complementares/regras_fatesg.py)**: Tabela de regras oficiais, categorias da Fatesg, fatores de cômputo (horas fixas e percentuais) e validação de requisitos mínimos.
-- **[auditor.py](file:///c:/Users/Aluno/Desktop/horas%20complementares/auditor.py)**: Motor de extração de texto (PDF nativo com `pypdf`, imagens com `pytesseract` e texto bruto) e inteligência de classificação para gerar o JSON estrito.
-- **[main.py](file:///c:/Users/Aluno/Desktop/horas%20complementares/main.py)**: Script executável principal com menu interativo, processamento em lote e exportação de relatórios.
-- **[test_auditor.py](file:///c:/Users/Aluno/Desktop/horas%20complementares/test_auditor.py)**: Bateria de testes unitários automatizados validando todos os cenários e regras.
+- **regras_fatesg.py**: Tabela de regras oficiais, categorias da Fatesg, fatores de cômputo (horas fixas e percentuais) e validação de requisitos mínimos.
+- **auditor.py**: Motor de extração de texto (PDF nativo com `pypdf`, imagens com `pytesseract` e texto bruto) e inteligência de classificação para gerar o JSON estrito.
+- **main.py**: Script executável principal com menu interativo, processamento em lote e exportação de relatórios.
+- **app.py**: Servidor web em Flask para a auditoria, com upload de arquivos, leitura OCR e exportação de relatórios pelo navegador.
+- **test_auditor.py**: Bateria de testes unitários automatizados validando todos os cenários e regras.
 - **`certificados/`**: Pasta onde você pode colocar seus arquivos de certificados (`.pdf`, `.png`, `.jpg`, `.txt`).
 - **`relatorio_auditoria.xlsx`**: Planilha Excel gerada automaticamente com design institucional e total de horas aprovadas.
 - **`relatorio_auditoria.json`**: Relatório em formato JSON com todos os dados estruturados.
@@ -41,6 +42,14 @@ Sistema em **Python** desenvolvido para analisar textos brutos e certificados (e
 ---
 
 ## Como Usar
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+Para ler certificados em imagem, é necessário ter o Tesseract OCR instalado no sistema.
 
 ### 1. Modo Interativo (Menu no Terminal)
 Basta executar:
